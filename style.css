@@ -1,0 +1,65 @@
+/* Hero section */
+.hero {
+    background: linear-gradient(135deg, #0f1923 0%, #1a1a2e 50%, #0f1923 100%);
+    border: 1px solid #ff4655;
+    border-radius: 12px;
+    padding: 80px 30px;
+    overflow: hidden;
+}
+
+.hero-bg-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 12rem;
+    font-weight: 900;
+    color: rgba(255, 70, 85, 0.04);
+    white-space: nowrap;
+    pointer-events: none;
+    letter-spacing: 20px;
+}
+
+/* Stat grid on home page */
+.stat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    max-width: 300px;
+    margin: 0 auto;
+}
+
+.stat-box {
+    background: #1a1a2e;
+    border: 1px solid #ff4655;
+    border-radius: 10px;
+    padding: 20px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.stat-num {
+    font-size: 2rem;
+    font-weight: 900;
+    color: #ff4655;
+    line-height: 1;
+}
+
+.stat-label {
+    font-size: 0.8rem;
+    color: #888;
+    margin-top: 4px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Role cards */
+.role-card {
+    border-width: 1px;
+    border-style: solid;
+}
+
+.role-icon {
+    font-size: 2rem;
+}
